@@ -12,7 +12,7 @@ datadir = getpref('Ding2025','Data');
 
 filedir = fullfile(datadir,'Figure2');
 if vgatFlag
-    filedir = 'data/figure2_VGAT';
+    filedir = fullfile(datadir,'Figure5');
 end
 
 filenames = dir(filedir);
@@ -34,10 +34,12 @@ end
 
 %%
 figName='Fig2_allPanels';
+folderName = 'Figures/Figure2';
 if vgatFlag
-    figName='Fig2_allPanels_VGAT';
+    figName='Fig5_allPanels';
+    folderName = 'Figures/Figure5';
 end
-folderName = 'figures/figure2';
+
 % saveas(gcf,fullfile(folderName,figName),'svg')
 
 end
