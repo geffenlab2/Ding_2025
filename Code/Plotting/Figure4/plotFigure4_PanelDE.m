@@ -2,7 +2,7 @@ function plotFigure4_PanelDE
 % plotFigure4_PanelDE
 % 
 
-load('Figure4_averages','barVals','barStd','reg_pos_resp','rnd_pos_resp','tune_pos_resp');
+load('Figure4REV_NewNateAverages','barVals','barStd','reg_pos_resp','rnd_pos_resp','tune_pos_resp');
 %%
 subplot(2,2,2);
 hold on;

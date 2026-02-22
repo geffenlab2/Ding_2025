@@ -60,7 +60,7 @@ formatFigs
 %%
 figName='Fig1_2PExample';
 folderName = 'figures/figure1';
-saveas(gcf,fullfile(folderName,figName),'svg')
+% saveas(gcf,fullfile(folderName,figName),'svg')
 
 
 end
