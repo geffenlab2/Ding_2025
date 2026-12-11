@@ -1,4 +1,4 @@
-function plotSFigure9_AllPanels(vgatFlag)
+function plotFigure2_AllPanels(vgatFlag)
 %PLOTALLPANELS Summary of this function goes here
 %   Detailed explanation goes here
 
@@ -10,7 +10,7 @@ figure('Position',[227 66 1181 863]);
 datadir = getpref('Ding2025','Data');
 
 
-filedir = fullfile(datadir,'SupplementalFigure9');
+filedir = fullfile(datadir,'Figure2');
 if vgatFlag
     filedir = fullfile(datadir,'Figure5');
 end
